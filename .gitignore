@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pyc
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+*.dll
+ControlCAN.dll
+.idea/
+*.bak*
+*.log
+c8051f500_flasher_config.json
+.DS_Store
